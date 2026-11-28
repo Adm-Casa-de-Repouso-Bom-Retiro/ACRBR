@@ -13,7 +13,11 @@
 
 ## Link de Acesso:
 - Link Vercel (Deploy Frontend): https://acrbr.vercel.app/
-- Link Fabroku (Deploy Backend): https://acrbr.class.fabricadesoftware.ifc.edu.br/
+  - Usuário: emilly@gmail.com
+  - Senha: e01052008
+- Link Fabroku (Deploy Backend): https://acrbr.class.fabricadesoftware.ifc.edu.br/admin
+  - Usuário: a@a.com
+  - Senha: teste.123
 
 ---
 ## Item 1: Descrição do Projeto
